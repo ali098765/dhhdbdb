@@ -174,6 +174,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
 
     fun saveApiKey(rawKey: String) {
         viewModelScope.launch {
+            GeminiApiClient.clearModelCache()
             settingsRepository.saveApiKey(rawKey)
             _connectionState.value = ConnectionCheckState.IDLE
             _connectionMessage.value = null
@@ -198,8 +199,20 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             when (val result = GeminiApiClient.testConnection(key)) {
                 is GeminiResult.Success -> {
                     settingsRepository.saveApiKey(key)
+                    val resolved = result.data
+                    val details = buildString {
+                        append(appContext.getString(R.string.key_test_ok))
+                        append("\nالترجمة: ")
+                        append(resolved.translationModel)
+                        if (resolved.ttsModel != null) {
+                            append(" • الصوت: ")
+                            append(resolved.ttsModel)
+                        } else {
+                            append(" • الصوت: صوت النظام المحلي")
+                        }
+                    }
                     _connectionState.value = ConnectionCheckState.SUCCESS
-                    _connectionMessage.value = appContext.getString(R.string.key_test_ok)
+                    _connectionMessage.value = details
                 }
                 is GeminiResult.Error -> {
                     _connectionState.value = ConnectionCheckState.ERROR

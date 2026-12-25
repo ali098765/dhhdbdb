@@ -78,4 +78,42 @@ class SadaArabiUnitTest {
         val raw = "«مرحباً\n  بكم في \"صدى عربي\"»"
         assertEquals("مرحباً بكم في صدى عربي", GeminiApiClient.cleanSubtitleText(raw))
     }
+
+    @Test
+    fun selectBestModelsPrefersLatestGeminiModelsOverLegacy25() {
+        val available = listOf(
+            "gemini-2.5-flash",
+            "gemini-3.5-flash-lite",
+            "gemini-3.8-flash",
+            "gemini-4-hydrogen",
+            "gemini-2.5-flash-preview-tts",
+            "gemini-3.8-flash-tts",
+            "gemini-text-embedding-004",
+        )
+        val resolved = GeminiApiClient.selectBestModels(available)
+        assertEquals("gemini-4-hydrogen", resolved?.translationModel)
+        assertEquals("gemini-3.8-flash-tts", resolved?.ttsModel)
+    }
+
+    @Test
+    fun selectBestModelsFallsBackGracefullyToUnknownFutureGeminiVersion() {
+        val available = listOf(
+            "gemini-4.2-flash",
+            "gemini-4.2-flash-tts",
+            "gemini-imagen-5",
+        )
+        val resolved = GeminiApiClient.selectBestModels(available)
+        assertEquals("gemini-4.2-flash", resolved?.translationModel)
+        assertEquals("gemini-4.2-flash-tts", resolved?.ttsModel)
+    }
+
+    @Test
+    fun normalizeToPcmChunkStripsRiffWavHeader() {
+        val pcm = ByteArray(100) { 0x22 }
+        val wav = PcmWavUtil.pcmToWav(pcm, sampleRate = 24_000)
+        val normalized = GeminiApiClient.normalizeToPcmChunk(wav, "audio/wav")
+        assertEquals(24_000, normalized.sampleRate)
+        assertEquals(100, normalized.pcmBytes.size)
+        assertEquals(0x22.toByte(), normalized.pcmBytes[0])
+    }
 }
