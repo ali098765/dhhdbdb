@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">صدى عربي</string>
+    <string name="app_tagline">ترجمة ودبلجة صوت النظام فورياً إلى العربية</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_voices">الأصوات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Service Status -->
+    <string name="status_ready">جاهز للتشغيل</string>
+    <string name="status_running">جاري الترجمة والدبلجة</string>
+    <string name="status_listening">بانتظار صوت النظام…</string>
+    <string name="status_translating">جاري الترجمة الفورية…</string>
+    <string name="status_needs_key">أدخل مفتاح API للبدء</string>
+    <string name="status_error">تعذر الاتصال</string>
+    <string name="status_unsupported">يتطلب أندرويد 10 أو أحدث</string>
+
+    <!-- Home Actions -->
+    <string name="action_start">بدء الترجمة والدبلجة</string>
+    <string name="action_stop">إيقاف الخدمة</string>
+    <string name="mode_subtitle_title">صندوق الترجمة العائم</string>
+    <string name="mode_subtitle_desc">سطرين ثابتين • نقر مزدوج للشفافية</string>
+    <string name="mode_dubbing_title">الدبلجة الصوتية</string>
+    <string name="mode_dubbing_desc">سرعة طبيعية ثابتة • يبقى الصوت الأصلي</string>
+
+    <!-- Quick Setup -->
+    <string name="setup_title">جاهزية التشغيل</string>
+    <string name="setup_api_key">مفتاح Gemini API</string>
+    <string name="setup_overlay">العرض فوق التطبيقات</string>
+    <string name="setup_audio_capture">التقاط صوت النظام</string>
+    <string name="setup_done">جاهز</string>
+    <string name="setup_needed">مطلوب</string>
+    <string name="mic_privacy_note">يُستخدم إذن الصوت لمتطلبات النظام عند قراءة الصوت الداخلي فقط؛ الميكروفون لا يُفتح إطلاقاً.</string>
+
+    <!-- Preview Box -->
+    <string name="preview_section_title">معاينة صندوق الترجمة العائم</string>
+    <string name="preview_hint_double_tap">انقر نقراً مزدوجاً على الصندوق للتبديل بين الخلفية الداكنة والشفافية الكاملة</string>
+    <string name="preview_btn_next_line">إضافة جملة تجريبية</string>
+    <string name="preview_btn_toggle_overlay">تجربة الصندوق فوق الشاشة</string>
+    <string name="preview_btn_hide_overlay">إخفاء الصندوق التجريبي</string>
+    <string name="preview_mode_dark">خلفية داكنة</string>
+    <string name="preview_mode_transparent">شفافية كاملة</string>
+    <string name="cd_close_subtitle">إغلاق صندوق الترجمة العائم</string>
+    <string name="cd_hero_art">تموجات صوتية تتحول إلى ترجمة عربية فورية</string>
+    <string name="cd_preview_voice">معاينة صوت الدبلجة</string>
+    <string name="cd_stop_preview">إيقاف المعاينة</string>
+
+    <!-- Live Feed -->
+    <string name="recent_lines_title">آخر العبارات المترجمة</string>
+    <string name="recent_lines_empty">ستظهر العبارات المترجمة هنا فور تشغيل الخدمة وبدء الصوت.</string>
+
+    <!-- Voices -->
+    <string name="voices_title">أصوات الدبلجة</string>
+    <string name="voices_subtitle">اختر الصوت المناسب واسمع عينة مباشرة قبل التفعيل</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_female">نسائي</string>
+    <string name="filter_male">رجالي</string>
+    <string name="badge_default">الافتراضي</string>
+    <string name="badge_fixed_speed">سرعة ثابتة طبيعية</string>
+    <string name="badge_original_volume">الصوت الأصلي بنفس مستواه</string>
+    <string name="btn_preview">معاينة</string>
+    <string name="btn_stop_preview">إيقاف</string>
+    <string name="btn_selected">مُختار</string>
+    <string name="voice_preview_needs_key">أدخل مفتاح Gemini API في الإعدادات لسماع معاينة الأصوات.</string>
+    <string name="voice_preview_fallback">تم تشغيل معاينة محلية باللغة العربية.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_subtitle">إعدادات بسيطة ومحفوظة محلياً على جهازك</string>
+    <string name="settings_api_section">مفتاح Gemini API</string>
+    <string name="settings_api_hint">ألصق مفتاح Gemini API الخاص بك هنا</string>
+    <string name="settings_api_note">يُحفظ المفتاح مشفراً محلياً على جهازك فقط، بدون تسجيل دخول أو خوادم وسيطة.</string>
+    <string name="btn_save_key">حفظ المفتاح</string>
+    <string name="btn_test_key">اختبار الاتصال</string>
+    <string name="btn_clear_key">مسح المفتاح</string>
+    <string name="key_saved_msg">تم حفظ المفتاح محلياً بأمان.</string>
+    <string name="key_cleared_msg">تم مسح المفتاح من الجهاز.</string>
+    <string name="key_test_ok">تم الاتصال بنجاح، المحرك جاهز للعمل.</string>
+    <string name="key_empty_error">الرجاء إدخال مفتاح API أولاً.</string>
+
+    <string name="settings_overlay_section">صندوق الترجمة العائم</string>
+    <string name="settings_bg_label">المظهر الافتراضي</string>
+    <string name="settings_bg_dark">داكن شبه شفاف</string>
+    <string name="settings_bg_transparent">شفاف بالكامل</string>
+    <string name="settings_bg_hint">يمكنك دائماً التبديل بالنقر المزدوج على الصندوق العائم.</string>
+    <string name="settings_font_label">حجم خط الترجمة</string>
+    <string name="font_small">صغير</string>
+    <string name="font_medium">متوسط</string>
+    <string name="font_large">كبير</string>
+    <string name="btn_reset_position">إعادة ضبط موضع الصندوق</string>
+    <string name="position_reset_msg">تمت إعادة ضبط موضع الصندوق للأسفل.</string>
+
+    <string name="settings_specs_section">مواصفات التشغيل الثابتة</string>
+    <string name="spec_style_label">أسلوب الترجمة</string>
+    <string name="spec_style_value">فصحى مبسطة (أسلوب نتفليكس)</string>
+    <string name="spec_source_label">مصدر الصوت</string>
+    <string name="spec_source_value">صوت النظام الداخلي فقط (بدون ميكروفون)</string>
+    <string name="spec_original_audio_label">صوت الفيديو الأصلي</string>
+    <string name="spec_original_audio_value">يبقى بنفس مستواه</string>
+    <string name="spec_dubbing_speed_label">مزامنة سرعة الدبلجة</string>
+    <string name="spec_dubbing_speed_value">ثابتة طبيعية</string>
+
+    <string name="settings_drm_note">ملاحظة تقنية: بعض تطبيقات البث المحمية بنظام DRM تمنع نظام أندرويد من التقاط صوتها الداخلي.</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">خدمة الترجمة والدبلجة الفورية</string>
+    <string name="notif_channel_desc">إشعار مستمر أثناء التقاط وترجمة صوت النظام الداخلي</string>
+    <string name="notif_title">صدى عربي يعمل الآن</string>
+    <string name="notif_text_listening">جاري ترجمة ودبلجة صوت النظام الداخلي</string>
+    <string name="notif_action_stop">إيقاف</string>
+    <string name="notif_action_toggle_box">الصندوق</string>
+    <string name="toast_overlay_hidden">تم إخفاء صندوق الترجمة</string>
+    <string name="toast_overlay_permission_needed">الرجاء منح إذن العرض فوق التطبيقات أولاً</string>
+    <string name="toast_capture_denied">تم إلغاء إذن التقاط صوت النظام</string>
+    <string name="toast_mic_perm_needed">يتطلب النظام هذا الإذن لالتقاط الصوت الداخلي فقط</string>
+    <string name="toast_service_started">بدأت الترجمة والدبلجة الفورية</string>
+    <string name="toast_service_stopped">تم إيقاف الخدمة</string>
+</resources>

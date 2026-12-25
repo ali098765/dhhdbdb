@@ -1,0 +1,6 @@
+{
+  "name": "صدى عربي",
+  "description": "مترجم ومدبلج صوت النظام الفوري إلى العربية الفصحى المبسطة مع صندوق ترجمة عائم بسطرين ثابتين ودبلجة صوتية مباشرة باستخدام مفتاح Gemini API محلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
